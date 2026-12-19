@@ -1,0 +1,225 @@
+aircraft,manufacturer,aircraft_category,propulsion_type,is_generic_entry,strikes,log10_strikes,ge_2000,strike_volume_tier,damaging,non_damaging_strikes,damage_rate_pct,wilson_ci_lower_pct,wilson_ci_upper_pct,damage_risk_tier,is_strikes_outlier,is_damage_rate_outlier
+A-320,Airbus,Commercial Airliner,Jet/Turbofan,0,17533,4.2439,1,Very High (2000+),1037,16496,5.91,5.57,6.27,Low (<10%),1,0
+B-737-800,Boeing,Commercial Airliner,Jet/Turbofan,0,15470,4.1895,1,Very High (2000+),664,14806,4.29,3.98,4.62,Low (<10%),1,0
+B-737-700,Boeing,Commercial Airliner,Jet/Turbofan,0,13200,4.1206,1,Very High (2000+),528,12672,4.0,3.68,4.35,Low (<10%),1,0
+EMB-170,Embraer,Regional Airliner,Jet/Turbofan,0,13041,4.1153,1,Very High (2000+),479,12562,3.67,3.36,4.01,Low (<10%),1,0
+A-319,Airbus,Commercial Airliner,Jet/Turbofan,0,10539,4.0228,1,Very High (2000+),545,9994,5.17,4.76,5.61,Low (<10%),1,0
+CRJ100/200,Bombardier/Canadair,Regional Airliner,Jet/Turbofan,0,9953,3.998,1,Very High (2000+),488,9465,4.9,4.5,5.34,Low (<10%),1,0
+B-737-300,Boeing,Commercial Airliner,Jet/Turbofan,0,9353,3.971,1,Very High (2000+),1027,8326,10.98,10.36,11.63,Moderate (10-20%),1,0
+A-321,Airbus,Commercial Airliner,Jet/Turbofan,0,9166,3.9622,1,Very High (2000+),445,8721,4.85,4.43,5.31,Low (<10%),1,0
+B-757-200,Boeing,Commercial Airliner,Jet/Turbofan,0,8960,3.9523,1,Very High (2000+),798,8162,8.91,8.33,9.51,Low (<10%),1,0
+EMB-145,Embraer,Regional Airliner,Jet/Turbofan,0,6682,3.8249,1,Very High (2000+),315,6367,4.71,4.23,5.25,Low (<10%),1,0
+B-737-8,Boeing,Commercial Airliner,Jet/Turbofan,0,6336,3.8018,1,Very High (2000+),174,6162,2.75,2.37,3.18,Low (<10%),1,0
+CRJ900,Bombardier/Canadair,Regional Airliner,Jet/Turbofan,0,5837,3.7662,1,Very High (2000+),173,5664,2.96,2.56,3.43,Low (<10%),1,0
+B-767-300,Boeing,Commercial Airliner,Jet/Turbofan,0,5615,3.7493,1,Very High (2000+),405,5210,7.21,6.57,7.92,Low (<10%),1,0
+B-737-7,Boeing,Commercial Airliner,Jet/Turbofan,0,5189,3.7151,1,Very High (2000+),173,5016,3.33,2.88,3.86,Low (<10%),1,0
+CRJ700,Bombardier/Canadair,Regional Airliner,Jet/Turbofan,0,4956,3.6951,1,Very High (2000+),167,4789,3.37,2.9,3.91,Low (<10%),1,0
+B-737-900,Boeing,Commercial Airliner,Jet/Turbofan,0,4804,3.6816,1,Very High (2000+),203,4601,4.23,3.69,4.83,Low (<10%),1,0
+A-300,Airbus,Commercial Airliner,Jet/Turbofan,0,4671,3.6694,1,Very High (2000+),254,4417,5.44,4.82,6.13,Low (<10%),1,0
+C-172,Cessna,General Aviation Piston,Piston,0,4550,3.658,1,Very High (2000+),1004,3546,22.07,20.88,23.29,High (20-35%),1,0
+B-727-200,Boeing,Commercial Airliner,Jet/Turbofan,0,3460,3.5391,1,Very High (2000+),255,3205,7.37,6.55,8.29,Low (<10%),1,0
+B-717-200,Boeing,Commercial Airliner,Jet/Turbofan,0,3460,3.5391,1,Very High (2000+),121,3339,3.5,2.93,4.16,Low (<10%),1,0
+DHC8 DASH 8,De Havilland Canada,Regional Airliner,Turboprop,0,3041,3.483,1,Very High (2000+),171,2870,5.62,4.86,6.5,Low (<10%),1,0
+MD-82,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,2979,3.4741,1,Very High (2000+),199,2780,6.68,5.84,7.63,Low (<10%),1,0
+PA-28,Piper,General Aviation Piston,Piston,0,2561,3.4084,1,Very High (2000+),673,1888,26.28,24.61,28.02,High (20-35%),1,0
+B-737-200,Boeing,Commercial Airliner,Jet/Turbofan,0,2503,3.3985,1,Very High (2000+),309,2194,12.35,11.11,13.69,Moderate (10-20%),1,0
+MD-11,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,2358,3.3725,1,Very High (2000+),103,2255,4.37,3.61,5.27,Low (<10%),1,0
+B-737-500,Boeing,Commercial Airliner,Jet/Turbofan,0,2136,3.3296,1,Very High (2000+),252,1884,11.8,10.5,13.23,Moderate (10-20%),1,0
+B-737,Boeing,Commercial Airliner,Jet/Turbofan,1,2108,3.3239,1,Very High (2000+),105,2003,4.98,4.13,5.99,Low (<10%),1,0
+MD-88,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,2099,3.322,1,Very High (2000+),162,1937,7.72,6.65,8.94,Low (<10%),1,0
+MD-83,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,1903,3.2794,0,High (500-1999),144,1759,7.57,6.46,8.84,Low (<10%),1,0
+EMB-190,Embraer,Regional Airliner,Jet/Turbofan,0,1889,3.2762,0,High (500-1999),94,1795,4.98,4.08,6.05,Low (<10%),1,0
+EMB-135,Embraer,Regional Airliner,Jet/Turbofan,0,1800,3.2553,0,High (500-1999),87,1713,4.83,3.94,5.92,Low (<10%),1,0
+MD-80,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,1,1715,3.2343,0,High (500-1999),100,1615,5.83,4.82,7.04,Low (<10%),1,0
+SAAB-340,Saab,Regional Airliner,Turboprop,0,1708,3.2325,0,High (500-1999),188,1520,11.01,9.61,12.58,Moderate (10-20%),1,0
+B-777-200,Boeing,Commercial Airliner,Jet/Turbofan,0,1699,3.2302,0,High (500-1999),118,1581,6.95,5.83,8.25,Low (<10%),1,0
+DC-9-30,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,1514,3.1801,0,High (500-1999),139,1375,9.18,7.83,10.74,Low (<10%),0,0
+BE-1900,Beechcraft,Regional Airliner,Turboprop,0,1500,3.1761,0,High (500-1999),281,1219,18.73,16.84,20.79,Moderate (10-20%),0,0
+DC-10-10,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,1386,3.1418,0,High (500-1999),83,1303,5.99,4.86,7.36,Low (<10%),0,0
+B-737-400,Boeing,Commercial Airliner,Jet/Turbofan,0,1376,3.1386,0,High (500-1999),219,1157,15.92,14.08,17.94,Moderate (10-20%),0,0
+EC135,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,1351,3.1307,0,High (500-1999),138,1213,10.21,8.71,11.94,Moderate (10-20%),0,0
+B-767-200,Boeing,Commercial Airliner,Jet/Turbofan,0,1214,3.0842,0,High (500-1999),111,1103,9.14,7.65,10.9,Low (<10%),0,0
+C-560,Cessna,Business Jet,Jet/Turbofan,0,1202,3.0799,0,High (500-1999),225,977,18.72,16.61,21.02,Moderate (10-20%),0,0
+A-220,Airbus,Commercial Airliner,Jet/Turbofan,0,1150,3.0607,0,High (500-1999),45,1105,3.91,2.94,5.2,Low (<10%),0,0
+B-727,Boeing,Commercial Airliner,Jet/Turbofan,1,1031,3.0133,0,High (500-1999),63,968,6.11,4.81,7.74,Low (<10%),0,0
+FOKKER F100,Fokker,Regional Airliner,Jet/Turbofan,0,1021,3.009,0,High (500-1999),80,941,7.84,6.34,9.65,Low (<10%),0,0
+B-737-9,Boeing,Commercial Airliner,Jet/Turbofan,0,1021,3.009,0,High (500-1999),45,976,4.41,3.31,5.85,Low (<10%),0,0
+EMB-120,Embraer,Regional Airliner,Turboprop,0,974,2.9886,0,High (500-1999),96,878,9.86,8.14,11.89,Low (<10%),0,0
+CIRRUS SR 20/22,Cirrus,General Aviation Piston,Piston,0,923,2.9652,0,High (500-1999),155,768,16.79,14.52,19.34,Moderate (10-20%),0,0
+B-747-400,Boeing,Commercial Airliner,Jet/Turbofan,0,915,2.9614,0,High (500-1999),183,732,20.0,17.54,22.71,Moderate (10-20%),0,0
+C-208,Cessna,Utility/Turboprop,Turboprop,0,856,2.9325,0,High (500-1999),157,699,18.34,15.89,21.07,Moderate (10-20%),0,0
+A-330,Airbus,Commercial Airliner,Jet/Turbofan,0,835,2.9217,0,High (500-1999),78,757,9.34,7.55,11.51,Low (<10%),0,0
+BELL-407,Bell,Helicopter,Rotorcraft,0,770,2.8865,0,High (500-1999),133,637,17.27,14.77,20.1,Moderate (10-20%),0,0
+BE-200 KING,Beechcraft,Utility/Turboprop,Turboprop,0,750,2.8751,0,High (500-1999),179,571,23.87,20.95,27.05,High (20-35%),0,0
+A-310,Airbus,Commercial Airliner,Jet/Turbofan,0,732,2.8645,0,High (500-1999),43,689,5.87,4.39,7.82,Low (<10%),0,0
+C-152,Cessna,General Aviation Piston,Piston,0,722,2.8585,0,High (500-1999),156,566,21.61,18.76,24.75,High (20-35%),0,0
+DC-9,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,1,713,2.8531,0,High (500-1999),41,672,5.75,4.27,7.71,Low (<10%),0,0
+CL-300,Bombardier/Canadair,Business Jet,Jet/Turbofan,0,712,2.8525,0,High (500-1999),72,640,10.11,8.11,12.55,Moderate (10-20%),0,0
+AEROS 350,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,670,2.8261,0,High (500-1999),132,538,19.7,16.87,22.88,Moderate (10-20%),0,0
+C-402,Cessna,General Aviation Piston,Piston,0,653,2.8149,0,High (500-1999),121,532,18.53,15.74,21.69,Moderate (10-20%),0,0
+BA-31 JETSTR,British Aerospace (BAe),Regional Airliner,Turboprop,0,637,2.8041,0,High (500-1999),170,467,26.69,23.4,30.25,High (20-35%),0,0
+BE-300 KING,Beechcraft,Utility/Turboprop,Turboprop,0,628,2.798,0,High (500-1999),136,492,21.66,18.61,25.04,High (20-35%),0,0
+PILATUS PC-12,Pilatus,Utility/Turboprop,Turboprop,0,627,2.7973,0,High (500-1999),113,514,18.02,15.21,21.22,Moderate (10-20%),0,0
+CITATIONJET,Cessna,Business Jet,Jet/Turbofan,0,600,2.7782,0,High (500-1999),105,495,17.5,14.67,20.74,Moderate (10-20%),0,0
+GULFSTREAM IV,Gulfstream,Business Jet,Jet/Turbofan,0,599,2.7774,0,High (500-1999),55,544,9.18,7.12,11.76,Low (<10%),0,0
+DC-10-30,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,578,2.7619,0,High (500-1999),35,543,6.06,4.39,8.31,Low (<10%),0,0
+BE-90 KING,Beechcraft,Utility/Turboprop,Turboprop,0,571,2.7566,0,High (500-1999),143,428,25.04,21.66,28.76,High (20-35%),0,0
+PA-44 SEMINOLE,Piper,General Aviation Piston,Piston,0,569,2.7551,0,High (500-1999),102,467,17.93,14.99,21.29,Moderate (10-20%),0,0
+BE-400 BJET,Beechcraft/Raytheon,Business Jet,Jet/Turbofan,0,557,2.7459,0,High (500-1999),107,450,19.21,16.15,22.69,Moderate (10-20%),0,0
+DC-9-50,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,519,2.7152,0,High (500-1999),29,490,5.59,3.92,7.91,Low (<10%),0,0
+C-182,Cessna,General Aviation Piston,Piston,0,516,2.7126,0,High (500-1999),191,325,37.02,32.96,41.26,Very High (>35%),0,0
+MD-90-30,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,498,2.6972,0,Medium (100-499),31,467,6.22,4.42,8.7,Low (<10%),0,0
+HAWKER 800,Hawker/BAe,Business Jet,Jet/Turbofan,0,486,2.6866,0,Medium (100-499),84,402,17.28,14.18,20.9,Moderate (10-20%),0,0
+LEARJET-45,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,482,2.683,0,Medium (100-499),68,414,14.11,11.28,17.5,Moderate (10-20%),0,0
+C-680 SOVEREIGN,Cessna,Business Jet,Jet/Turbofan,0,477,2.6785,0,Medium (100-499),66,411,13.84,11.03,17.23,Moderate (10-20%),0,0
+EUROCOPTER BK 117,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,471,2.673,0,Medium (100-499),74,397,15.71,12.7,19.27,Moderate (10-20%),0,0
+CL-600,Bombardier/Canadair,Business Jet,Jet/Turbofan,0,457,2.6599,0,Medium (100-499),52,405,11.38,8.78,14.62,Moderate (10-20%),0,0
+DC-9-40,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,455,2.658,0,Medium (100-499),23,432,5.05,3.39,7.47,Low (<10%),0,0
+CITATION X,Cessna,Business Jet,Jet/Turbofan,0,447,2.6503,0,Medium (100-499),70,377,15.66,12.59,19.32,Moderate (10-20%),0,0
+ATR-42,ATR,Regional Airliner,Turboprop,0,440,2.6435,0,Medium (100-499),35,405,7.95,5.77,10.86,Low (<10%),0,0
+LEARJET-35,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,434,2.6375,0,Medium (100-499),118,316,27.19,23.22,31.56,High (20-35%),0,0
+DASSAULT-2000,Dassault,Business Jet,Jet/Turbofan,0,413,2.616,0,Medium (100-499),75,338,18.16,14.74,22.17,Moderate (10-20%),0,0
+PA-31 NAVAJO,Piper,General Aviation Piston,Piston,0,408,2.6107,0,Medium (100-499),88,320,21.57,17.85,25.82,High (20-35%),0,0
+B-777-300,Boeing,Commercial Airliner,Jet/Turbofan,0,377,2.5763,0,Medium (100-499),30,347,7.96,5.63,11.13,Low (<10%),0,0
+B-757-300,Boeing,Commercial Airliner,Jet/Turbofan,0,376,2.5752,0,Medium (100-499),30,346,7.98,5.65,11.16,Low (<10%),0,0
+EXPERIMENTAL,Unspecified/Experimental,Generic/Unspecified,Unknown/Generic,1,373,2.5717,0,Medium (100-499),153,220,41.02,36.14,46.08,Very High (>35%),0,0
+B-747-1/200,Boeing,Commercial Airliner,Jet/Turbofan,0,356,2.5514,0,Medium (100-499),117,239,32.87,28.19,37.9,High (20-35%),0,0
+ATR-72,ATR,Regional Airliner,Turboprop,0,353,2.5478,0,Medium (100-499),24,329,6.8,4.61,9.92,Low (<10%),0,0
+C-550,Cessna,Business Jet,Jet/Turbofan,0,350,2.5441,0,Medium (100-499),92,258,26.29,21.95,31.14,High (20-35%),0,0
+BE-58 BARON,Beechcraft,General Aviation Piston,Piston,0,334,2.5237,0,Medium (100-499),106,228,31.74,26.98,36.91,High (20-35%),0,0
+BELL-206,Bell,Helicopter,Rotorcraft,0,322,2.5079,0,Medium (100-499),122,200,37.89,32.76,43.3,Very High (>35%),0,0
+DC-8-70,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,315,2.4983,0,Medium (100-499),31,284,9.84,7.02,13.63,Low (<10%),0,0
+EMB-505 PHENOM 300,Embraer,Business Jet,Jet/Turbofan,0,307,2.4871,0,Medium (100-499),49,258,15.96,12.29,20.47,Moderate (10-20%),0,0
+B-787-9,Boeing,Commercial Airliner,Jet/Turbofan,0,306,2.4857,0,Medium (100-499),12,294,3.92,2.26,6.73,Low (<10%),0,0
+DASSAULT-900,Dassault,Business Jet,Jet/Turbofan,0,304,2.4829,0,Medium (100-499),68,236,22.37,18.05,27.38,High (20-35%),0,0
+LEARJET-60,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,290,2.4624,0,Medium (100-499),55,235,18.97,14.87,23.87,Moderate (10-20%),0,0
+C-650,Cessna,Business Jet,Jet/Turbofan,0,289,2.4609,0,Medium (100-499),79,210,27.34,22.52,32.75,High (20-35%),0,0
+PA-32,Piper,General Aviation Piston,Piston,0,287,2.4579,0,Medium (100-499),107,180,37.28,31.89,43.01,Very High (>35%),0,0
+CITATION EXL,Cessna,Business Jet,Jet/Turbofan,0,282,2.4502,0,Medium (100-499),41,241,14.54,10.9,19.13,Moderate (10-20%),0,0
+EC130,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,280,2.4472,0,Medium (100-499),40,240,14.29,10.67,18.87,Moderate (10-20%),0,0
+CL-601/604,Bombardier/Canadair,Business Jet,Jet/Turbofan,0,276,2.4409,0,Medium (100-499),47,229,17.03,13.05,21.91,Moderate (10-20%),0,0
+CITATION II,Cessna,Business Jet,Jet/Turbofan,0,270,2.4314,0,Medium (100-499),98,172,36.3,30.79,42.19,Very High (>35%),0,0
+B-777,Boeing,Commercial Airliner,Jet/Turbofan,1,270,2.4314,0,Medium (100-499),5,265,1.85,0.79,4.26,Low (<10%),0,0
+C-310,Cessna,General Aviation Piston,Piston,0,266,2.4249,0,Medium (100-499),87,179,32.71,27.35,38.56,High (20-35%),0,0
+C-130,Lockheed,Military/Special,Turboprop,0,265,2.4232,0,Medium (100-499),12,253,4.53,2.61,7.75,Low (<10%),0,0
+B-767,Boeing,Commercial Airliner,Jet/Turbofan,1,265,2.4232,0,Medium (100-499),22,243,8.3,5.55,12.25,Low (<10%),0,0
+C-150,Cessna,General Aviation Piston,Piston,0,263,2.42,0,Medium (100-499),79,184,30.04,24.82,35.83,High (20-35%),0,0
+BD-700 GLOBAL EXPRES,Bombardier/Canadair,Business Jet,Jet/Turbofan,0,256,2.4082,0,Medium (100-499),32,224,12.5,9.0,17.11,Moderate (10-20%),0,0
+B-727-100,Boeing,Commercial Airliner,Jet/Turbofan,0,247,2.3927,0,Medium (100-499),21,226,8.5,5.63,12.65,Low (<10%),0,0
+GULFSTREAM V,Gulfstream,Business Jet,Jet/Turbofan,0,243,2.3856,0,Medium (100-499),26,217,10.7,7.41,15.22,Moderate (10-20%),0,0
+C-210 CENTURION,Cessna,General Aviation Piston,Piston,0,240,2.3802,0,Medium (100-499),83,157,34.58,28.85,40.8,High (20-35%),0,0
+DIAMOND DA40 STAR,Diamond,General Aviation Piston,Piston,0,238,2.3766,0,Medium (100-499),28,210,11.76,8.27,16.48,Moderate (10-20%),0,0
+B-767-400,Boeing,Commercial Airliner,Jet/Turbofan,0,236,2.3729,0,Medium (100-499),22,214,9.32,6.24,13.71,Low (<10%),0,0
+B-787-8,Boeing,Commercial Airliner,Jet/Turbofan,0,232,2.3655,0,Medium (100-499),6,226,2.59,1.19,5.53,Low (<10%),0,0
+DASSAULT-50 FALCON,Dassault,Business Jet,Jet/Turbofan,0,228,2.3579,0,Medium (100-499),52,176,22.81,17.84,28.68,High (20-35%),0,0
+PA-34 SENECA,Piper,General Aviation Piston,Piston,0,224,2.3502,0,Medium (100-499),52,172,23.21,18.17,29.17,High (20-35%),0,0
+DASSAULT-20 FALCON,Dassault,Business Jet,Jet/Turbofan,0,220,2.3424,0,Medium (100-499),37,183,16.82,12.45,22.32,Moderate (10-20%),0,0
+SHORTS 360,Short Brothers,Regional Airliner,Turboprop,0,219,2.3404,0,Medium (100-499),14,205,6.39,3.85,10.44,Low (<10%),0,0
+BE-36,Beechcraft,General Aviation Piston,Piston,0,219,2.3404,0,Medium (100-499),92,127,42.01,35.66,48.63,Very High (>35%),0,0
+SIKORSKY S-76,Sikorsky,Helicopter,Rotorcraft,0,218,2.3385,0,Medium (100-499),44,174,20.18,15.39,26.01,High (20-35%),0,0
+LOCKHEED C-130,Lockheed,Military/Special,Turboprop,0,214,2.3304,0,Medium (100-499),23,191,10.75,7.27,15.61,Moderate (10-20%),0,0
+DC-10,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,1,210,2.3222,0,Medium (100-499),13,197,6.19,3.65,10.3,Low (<10%),0,0
+EMB-500 PHENOM 100,Embraer,Business Jet,Jet/Turbofan,0,206,2.3139,0,Medium (100-499),28,178,13.59,9.57,18.94,Moderate (10-20%),0,0
+B-747-8 SERIES,Boeing,Commercial Airliner,Jet/Turbofan,0,201,2.3032,0,Medium (100-499),19,182,9.45,6.14,14.29,Low (<10%),0,0
+DORNIER 328,Dornier,Regional Airliner,Turboprop,0,199,2.2989,0,Medium (100-499),20,179,10.05,6.6,15.01,Moderate (10-20%),0,0
+BA-41 JETSTR,British Aerospace (BAe),Regional Airliner,Turboprop,0,197,2.2945,0,Medium (100-499),38,159,19.29,14.39,25.37,Moderate (10-20%),0,0
+CL-350,Bombardier/Canadair,Business Jet,Jet/Turbofan,0,188,2.2742,0,Medium (100-499),9,179,4.79,2.54,8.85,Low (<10%),0,0
+DIAMOND DA20 KATANA,Diamond,General Aviation Piston,Piston,0,186,2.2695,0,Medium (100-499),10,176,5.38,2.95,9.61,Low (<10%),0,0
+BE-35,Beechcraft,General Aviation Piston,Piston,0,180,2.2553,0,Medium (100-499),89,91,49.44,42.23,56.68,Very High (>35%),0,1
+LEARJET-31,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,177,2.248,0,Medium (100-499),53,124,29.94,23.68,37.06,High (20-35%),0,0
+GULFSTREAM G200,Gulfstream,Business Jet,Jet/Turbofan,0,166,2.2201,0,Medium (100-499),24,142,14.46,9.91,20.61,Moderate (10-20%),0,0
+C-421,Cessna,General Aviation Piston,Piston,0,166,2.2201,0,Medium (100-499),49,117,29.52,23.11,36.86,High (20-35%),0,0
+DC-8-63,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,164,2.2148,0,Medium (100-499),20,144,12.2,8.03,18.09,Moderate (10-20%),0,0
+C-525B,Cessna,Business Jet,Jet/Turbofan,0,162,2.2095,0,Medium (100-499),25,137,15.43,10.68,21.79,Moderate (10-20%),0,0
+BE-99,Beechcraft,Regional Airliner,Turboprop,0,157,2.1959,0,Medium (100-499),43,114,27.39,21.02,34.84,High (20-35%),0,0
+C-414,Cessna,General Aviation Piston,Piston,0,156,2.1931,0,Medium (100-499),43,113,27.56,21.16,35.05,High (20-35%),0,0
+SA227 AC METRO III,Fairchild/Swearingen,Regional Airliner,Turboprop,0,155,2.1903,0,Medium (100-499),51,104,32.9,26.0,40.64,High (20-35%),0,0
+C-206,Cessna,General Aviation Piston,Piston,0,153,2.1847,0,Medium (100-499),59,94,38.56,31.22,46.47,Very High (>35%),0,0
+GULFSTREAM G280,Gulfstream,Business Jet,Jet/Turbofan,0,149,2.1732,0,Medium (100-499),23,126,15.44,10.51,22.1,Moderate (10-20%),0,0
+DIAMOND DA42 TWIN STAR,Diamond,General Aviation Piston,Piston,0,148,2.1703,0,Medium (100-499),14,134,9.46,5.72,15.25,Low (<10%),0,0
+A-350,Airbus,Commercial Airliner,Jet/Turbofan,0,137,2.1367,0,Medium (100-499),10,127,7.3,4.01,12.92,Low (<10%),0,0
+HAWKER-SDLY HS125,Hawker/BAe,Business Jet,Jet/Turbofan,0,136,2.1335,0,Medium (100-499),39,97,28.68,21.74,36.78,High (20-35%),0,0
+B-747,Boeing,Commercial Airliner,Jet/Turbofan,1,134,2.1271,0,Medium (100-499),24,110,17.91,12.34,25.27,Moderate (10-20%),0,0
+AW 139,AgustaWestland/Leonardo,Helicopter,Rotorcraft,0,133,2.1239,0,Medium (100-499),15,118,11.28,6.95,17.78,Moderate (10-20%),0,0
+DORNIER 328J,Dornier,Regional Airliner,Jet/Turbofan,0,132,2.1206,0,Medium (100-499),20,112,15.15,10.03,22.25,Moderate (10-20%),0,0
+B-757,Boeing,Commercial Airliner,Jet/Turbofan,1,131,2.1173,0,Medium (100-499),7,124,5.34,2.61,10.62,Low (<10%),0,0
+C-500,Cessna,Business Jet,Jet/Turbofan,0,130,2.1139,0,Medium (100-499),49,81,37.69,29.83,46.26,Very High (>35%),0,0
+A-318,Airbus,Commercial Airliner,Jet/Turbofan,0,129,2.1106,0,Medium (100-499),8,121,6.2,3.18,11.76,Low (<10%),0,0
+L-1011,Lockheed,Commercial Airliner,Jet/Turbofan,0,122,2.0864,0,Medium (100-499),21,101,17.21,11.54,24.89,Moderate (10-20%),0,0
+LEARJET-55,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,121,2.0828,0,Medium (100-499),32,89,26.45,19.4,34.94,High (20-35%),0,0
+DC-9-10,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,121,2.0828,0,Medium (100-499),12,109,9.92,5.76,16.54,Low (<10%),0,0
+DC-8-61,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,0,121,2.0828,0,Medium (100-499),18,103,14.88,9.62,22.29,Moderate (10-20%),0,0
+PA-46 MALIBU,Piper,General Aviation Piston,Piston,0,118,2.0719,0,Medium (100-499),32,86,27.12,19.91,35.77,High (20-35%),0,0
+IAI-1124,IAI,Business Jet,Jet/Turbofan,0,116,2.0645,0,Medium (100-499),20,96,17.24,11.45,25.14,Moderate (10-20%),0,0
+BA-ATP,British Aerospace (BAe),Regional Airliner,Turboprop,0,113,2.0531,0,Medium (100-499),14,99,12.39,7.53,19.73,Moderate (10-20%),0,0
+LOCKHEED P3B,Lockheed,Military/Special,Turboprop,0,112,2.0492,0,Medium (100-499),13,99,11.61,6.91,18.85,Moderate (10-20%),0,0
+MU-2,Mitsubishi,Utility/Turboprop,Turboprop,0,111,2.0453,0,Medium (100-499),32,79,28.83,21.22,37.85,High (20-35%),0,0
+A-340,Airbus,Commercial Airliner,Jet/Turbofan,0,110,2.0414,0,Medium (100-499),18,92,16.36,10.61,24.39,Moderate (10-20%),0,0
+MOONEY M20,Mooney,General Aviation Piston,Piston,0,109,2.0374,0,Medium (100-499),35,74,32.11,24.08,41.36,High (20-35%),0,0
+GULFSTREAM G550,Gulfstream,Business Jet,Jet/Turbofan,0,108,2.0334,0,Medium (100-499),12,96,11.11,6.47,18.42,Moderate (10-20%),0,0
+BA-125-800,Hawker/BAe,Business Jet,Jet/Turbofan,0,107,2.0294,0,Medium (100-499),14,93,13.08,7.96,20.77,Moderate (10-20%),0,0
+SIKORSKY S-92,Sikorsky,Helicopter,Rotorcraft,0,106,2.0253,0,Medium (100-499),9,97,8.49,4.53,15.35,Low (<10%),0,0
+FOKKER F28 MK 4000,Fokker,Regional Airliner,Jet/Turbofan,0,106,2.0253,0,Medium (100-499),12,94,11.32,6.6,18.75,Moderate (10-20%),0,0
+ROBINSON R44,Robinson,Helicopter,Rotorcraft,0,104,2.017,0,Medium (100-499),36,68,34.62,26.17,44.16,High (20-35%),0,0
+CASA CN-235,CASA/Airbus Military,Military/Special,Turboprop,0,103,2.0128,0,Medium (100-499),6,97,5.83,2.7,12.13,Low (<10%),0,0
+C-340,Cessna,General Aviation Piston,Piston,0,103,2.0128,0,Medium (100-499),26,77,25.24,17.85,34.42,High (20-35%),0,0
+PA-31-350,Piper,General Aviation Piston,Piston,0,102,2.0086,0,Medium (100-499),27,75,26.47,18.88,35.77,High (20-35%),0,0
+LEARJET-25,Learjet/Bombardier,Business Jet,Jet/Turbofan,0,102,2.0086,0,Medium (100-499),33,69,32.35,24.06,41.93,High (20-35%),0,0
+GULFSTREAM G100/G150,Gulfstream,Business Jet,Jet/Turbofan,0,102,2.0086,0,Medium (100-499),9,93,8.82,4.71,15.92,Low (<10%),0,0
+BE-55 BARON,Beechcraft,General Aviation Piston,Piston,0,100,2.0,0,Medium (100-499),38,62,38.0,29.1,47.79,Very High (>35%),0,0
+AW 119,AgustaWestland/Leonardo,Helicopter,Rotorcraft,0,99,1.9956,0,Low (50-99),14,85,14.14,8.61,22.35,Moderate (10-20%),0,0
+BE-100 KING,Beechcraft,Utility/Turboprop,Turboprop,0,98,1.9912,0,Low (50-99),29,69,29.59,21.46,39.26,High (20-35%),0,0
+RKWL TURBO COMMANDER 690,Rockwell,Utility/Turboprop,Turboprop,0,96,1.9823,0,Low (50-99),28,68,29.17,21.02,38.92,High (20-35%),0,0
+MERLIN III,Fairchild/Swearingen,Utility/Turboprop,Turboprop,0,95,1.9777,0,Low (50-99),12,83,12.63,7.38,20.79,Moderate (10-20%),0,0
+AW 109,AgustaWestland/Leonardo,Helicopter,Rotorcraft,0,94,1.9731,0,Low (50-99),26,68,27.66,19.63,37.44,High (20-35%),0,0
+RAYTHEON 390,Beechcraft/Raytheon,Business Jet,Jet/Turbofan,0,93,1.9685,0,Low (50-99),7,86,7.53,3.69,14.73,Low (<10%),0,0
+HAWKER 1000,Hawker/BAe,Business Jet,Jet/Turbofan,0,93,1.9685,0,Low (50-99),29,64,31.18,22.67,41.19,High (20-35%),0,0
+C-441 CONQUEST,Cessna,Utility/Turboprop,Turboprop,0,93,1.9685,0,Low (50-99),23,70,24.73,17.08,34.39,High (20-35%),0,0
+AEROS SA365,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,93,1.9685,0,Low (50-99),13,80,13.98,8.35,22.46,Moderate (10-20%),0,0
+T-38A,Northrop,Military/Special,Jet/Turbofan,0,92,1.9638,0,Low (50-99),11,81,11.96,6.81,20.15,Moderate (10-20%),0,0
+DC-8,McDonnell Douglas,Commercial Airliner,Jet/Turbofan,1,91,1.959,0,Low (50-99),6,85,6.59,3.06,13.65,Low (<10%),0,0
+BE-33,Beechcraft,General Aviation Piston,Piston,0,91,1.959,0,Low (50-99),51,40,56.04,45.81,65.79,Very High (>35%),0,1
+ROBINSON R22,Robinson,Helicopter,Rotorcraft,0,88,1.9445,0,Low (50-99),20,68,22.73,15.22,32.51,High (20-35%),0,0
+BE-76 DUCHESS,Beechcraft,General Aviation Piston,Piston,0,88,1.9445,0,Low (50-99),26,62,29.55,21.03,39.77,High (20-35%),0,0
+PA-23-250,Piper,General Aviation Piston,Piston,0,87,1.9395,0,Low (50-99),41,46,47.13,36.98,57.51,Very High (>35%),0,1
+GULFSTREAM III,Gulfstream,Business Jet,Jet/Turbofan,0,85,1.9294,0,Low (50-99),11,74,12.94,7.38,21.7,Moderate (10-20%),0,0
+FOKKER F28 MK 1000,Fokker,Regional Airliner,Jet/Turbofan,0,85,1.9294,0,Low (50-99),9,76,10.59,5.67,18.91,Moderate (10-20%),0,0
+GULFSTREAM II,Gulfstream,Business Jet,Jet/Turbofan,0,84,1.9243,0,Low (50-99),12,72,14.29,8.36,23.33,Moderate (10-20%),0,0
+BA-AVRO-146-RJ85,British Aerospace (BAe),Regional Airliner,Jet/Turbofan,0,84,1.9243,0,Low (50-99),11,73,13.1,7.47,21.95,Moderate (10-20%),0,0
+DASSAULT-10 FALCON,Dassault,Business Jet,Jet/Turbofan,0,81,1.9085,0,Low (50-99),24,57,29.63,20.79,40.31,High (20-35%),0,0
+DASSAULT-200 FALCON,Dassault,Business Jet,Jet/Turbofan,0,79,1.8976,0,Low (50-99),12,67,15.19,8.91,24.7,Moderate (10-20%),0,0
+BE-350 SUPER KING,Beechcraft,Utility/Turboprop,Turboprop,0,79,1.8976,0,Low (50-99),13,66,16.46,9.88,26.15,Moderate (10-20%),0,0
+A-380,Airbus,Commercial Airliner,Jet/Turbofan,0,78,1.8921,0,Low (50-99),3,75,3.85,1.32,10.71,Low (<10%),0,0
+HAWKER 900,Hawker/BAe,Business Jet,Jet/Turbofan,0,76,1.8808,0,Low (50-99),13,63,17.11,10.28,27.1,Moderate (10-20%),0,0
+CRJ550,Bombardier/Canadair,Regional Airliner,Jet/Turbofan,0,76,1.8808,0,Low (50-99),2,74,2.63,0.72,9.1,Low (<10%),0,0
+DASSAULT FALCON 7X,Dassault,Business Jet,Jet/Turbofan,0,73,1.8633,0,Low (50-99),5,68,6.85,2.96,15.05,Low (<10%),0,0
+B-787-10,Boeing,Commercial Airliner,Jet/Turbofan,0,73,1.8633,0,Low (50-99),5,68,6.85,2.96,15.05,Low (<10%),0,0
+PA-31T CHEYENNE,Piper,Utility/Turboprop,Turboprop,0,72,1.8573,0,Low (50-99),25,47,34.72,24.75,46.24,High (20-35%),0,0
+LIGHT-SPORT,Unspecified/Light-Sport,General Aviation Piston,Piston,1,72,1.8573,0,Low (50-99),22,50,30.56,21.13,41.95,High (20-35%),0,0
+IAI ASTRA JT,IAI,Business Jet,Jet/Turbofan,0,71,1.8513,0,Low (50-99),11,60,15.49,8.88,25.65,Moderate (10-20%),0,0
+CITATION,Cessna,Business Jet,Jet/Turbofan,1,71,1.8513,0,Low (50-99),11,60,15.49,8.88,25.65,Moderate (10-20%),0,0
+GULFSTREAM G600,Gulfstream,Business Jet,Jet/Turbofan,0,70,1.8451,0,Low (50-99),9,61,12.86,6.91,22.66,Moderate (10-20%),0,0
+GRUMMAN AA5,Grumman,General Aviation Piston,Piston,0,70,1.8451,0,Low (50-99),31,39,44.29,33.25,55.92,Very High (>35%),0,0
+C-177,Cessna,General Aviation Piston,Piston,0,67,1.8261,0,Low (50-99),32,35,47.76,36.25,59.52,Very High (>35%),0,1
+SOCATA TBM700,SOCATA/Daher,Utility/Turboprop,Turboprop,0,66,1.8195,0,Low (50-99),11,55,16.67,9.57,27.43,Moderate (10-20%),0,0
+GULFSTREAM G650,Gulfstream,Business Jet,Jet/Turbofan,0,66,1.8195,0,Low (50-99),9,57,13.64,7.34,23.93,Moderate (10-20%),0,0
+PA-60 600,Piper,General Aviation Piston,Piston,0,65,1.8129,0,Low (50-99),13,52,20.0,12.08,31.27,Moderate (10-20%),0,0
+HELICOPTER,Unspecified/Helicopter,Helicopter,Rotorcraft,1,65,1.8129,0,Low (50-99),15,50,23.08,14.51,34.64,High (20-35%),0,0
+PA-38 TOMAHAWK,Piper,General Aviation Piston,Piston,0,63,1.7993,0,Low (50-99),24,39,38.1,27.12,50.44,Very High (>35%),0,0
+HC-130J,Lockheed,Military/Special,Turboprop,0,62,1.7924,0,Low (50-99),2,60,3.23,0.89,11.02,Low (<10%),0,0
+PA-24 COMANCHE,Piper,General Aviation Piston,Piston,0,60,1.7782,0,Low (50-99),33,27,55.0,42.49,66.91,Very High (>35%),0,1
+CESSNA,Cessna,Generic/Unspecified,Unknown/Generic,1,60,1.7782,0,Low (50-99),6,54,10.0,4.66,20.15,Low (<10%),0,0
+RKWL SABRELINER,Rockwell,Business Jet,Jet/Turbofan,0,58,1.7634,0,Low (50-99),12,46,20.69,12.25,32.77,High (20-35%),0,0
+EMB-545 LEGACY 450,Embraer,Business Jet,Jet/Turbofan,0,58,1.7634,0,Low (50-99),4,54,6.9,2.71,16.43,Low (<10%),0,0
+DHC6,De Havilland Canada,Utility/Turboprop,Turboprop,0,57,1.7559,0,Low (50-99),17,40,29.82,19.53,42.66,High (20-35%),0,0
+CANADAIR,Bombardier/Canadair,Generic/Unspecified,Jet/Turbofan,1,57,1.7559,0,Low (50-99),0,57,0.0,0.0,6.31,Low (<10%),0,0
+BA-146,British Aerospace (BAe),Regional Airliner,Jet/Turbofan,1,57,1.7559,0,Low (50-99),7,50,12.28,6.08,23.25,Moderate (10-20%),0,0
+HONDAJET HA-420,Honda,Business Jet,Jet/Turbofan,0,55,1.7404,0,Low (50-99),2,53,3.64,1.0,12.32,Low (<10%),0,0
+BELL-429,Bell,Helicopter,Rotorcraft,0,55,1.7404,0,Low (50-99),6,49,10.91,5.1,21.83,Moderate (10-20%),0,0
+HH-65,Eurocopter/Airbus Helicopters,Helicopter,Rotorcraft,0,53,1.7243,0,Low (50-99),5,48,9.43,4.1,20.25,Low (<10%),0,0
+EMB-550 LEGACY 500,Embraer,Business Jet,Jet/Turbofan,0,52,1.716,0,Low (50-99),7,45,13.46,6.68,25.27,Moderate (10-20%),0,0
+BE-23 SUNDOWNER,Beechcraft,General Aviation Piston,Piston,0,52,1.716,0,Low (50-99),21,31,40.38,28.16,53.93,Very High (>35%),0,0
+BA-125-700,Hawker/BAe,Business Jet,Jet/Turbofan,0,52,1.716,0,Low (50-99),15,37,28.85,18.33,42.27,High (20-35%),0,0
+PIAGGIO P180,Piaggio,Utility/Turboprop,Turboprop,0,51,1.7076,0,Low (50-99),8,43,15.69,8.17,28.01,Moderate (10-20%),0,0
+HUGHES 369,Hughes/MD Helicopters,Helicopter,Rotorcraft,0,51,1.7076,0,Low (50-99),18,33,35.29,23.63,49.01,Very High (>35%),0,0
+SIKORSKY UH-60,Sikorsky,Helicopter,Rotorcraft,0,50,1.699,0,Low (50-99),7,43,14.0,6.95,26.19,Moderate (10-20%),0,0
